@@ -6,14 +6,6 @@
 
 Laboratório prático de criação e configuração de Amazon VPC completa com subnets públicas/privadas, internet gateway, NAT gateway e servidor bastion.
 
-## 🏷️ NOME DO REPOSITÓRIO
-
-**`aws-vpc-configuration-lab`**
-
-## 📝 ABOUT/DESCRIÇÃO
-
-**"Laboratório completo de configuração de Amazon VPC - Implementação de arquitetura de rede multi-tier com segurança, NAT gateway e servidor bastion"**
-
 *Descrição detalhada:*
 ```
 🌐 Lab prático de networking AWS
